@@ -1,0 +1,13 @@
+{"time":"2025-11-07T13:44:46.235515397+08:00","level":"INFO","msg":"stream: starting","core version":"0.22.3"}
+{"time":"2025-11-07T13:44:47.508807698+08:00","level":"INFO","msg":"stream: created new stream","id":"sw2taqpu"}
+{"time":"2025-11-07T13:44:47.508928345+08:00","level":"INFO","msg":"handler: started","stream_id":"sw2taqpu"}
+{"time":"2025-11-07T13:44:47.509100153+08:00","level":"INFO","msg":"stream: started","id":"sw2taqpu"}
+{"time":"2025-11-07T13:44:47.509131596+08:00","level":"INFO","msg":"writer: started","stream_id":"sw2taqpu"}
+{"time":"2025-11-07T13:44:47.509135913+08:00","level":"INFO","msg":"sender: started","stream_id":"sw2taqpu"}
+{"time":"2025-11-07T13:44:47.511294717+08:00","level":"INFO","msg":"stream: closing","id":"sw2taqpu"}
+{"time":"2025-11-07T13:44:47.512307917+08:00","level":"ERROR","msg":"sender: uploadConfigFile: runupserter: run not yet initialized"}
+{"time":"2025-11-07T13:44:47.563424053+08:00","level":"ERROR","msg":"runfiles: runupserter: run not yet initialized"}
+{"time":"2025-11-07T13:44:47.564492805+08:00","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2025-11-07T13:44:47.564542013+08:00","level":"INFO","msg":"handler: closed","stream_id":"sw2taqpu"}
+{"time":"2025-11-07T13:44:47.564608632+08:00","level":"INFO","msg":"sender: closed","stream_id":"sw2taqpu"}
+{"time":"2025-11-07T13:44:47.564623958+08:00","level":"INFO","msg":"stream: closed","id":"sw2taqpu"}

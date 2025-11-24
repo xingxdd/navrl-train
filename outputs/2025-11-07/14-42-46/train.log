@@ -1,0 +1,12 @@
+[2025-11-07 14:42:46,509][asyncio][DEBUG] - Using selector: EpollSelector
+[2025-11-07 14:42:49,690][omni.kit.telemetry.impl.sentry_extension][INFO] - sentry is disabled for external build
+[2025-11-07 14:42:49,690][omni.kit.telemetry.impl.sentry_extension][INFO] - sentry is disabled for external build
+[2025-11-07 14:42:53,237][omni.kit.profiler.window][WARNING] - remove _SpanInstance.__lt__ and use insort 'key' arg instead
+[2025-11-07 14:45:19,272][trimesh.util][DEBUG] - falling back to hashlib hashing: `pip install xxhash`for 50x faster cache checks
+[2025-11-07 14:45:19,771][root][INFO] - Reading Hummingbird's params from /home/amax/data/wjh/NavRL/isaac-training/third_party/OmniDrones/omni_drones/robots/assets/usd/hummingbird.yaml.
+[2025-11-07 14:45:21,438][trimesh.util][DEBUG] - 2 items cleared from cache: ['face_normals', 'triangles']
+[2025-11-07 14:45:53,427][root][INFO] - Default parameters:
+Mass: [[0.6800000071525574]]
+Inertia: [[0.007000000681728125, 0.007000000681728125, 0.011999999172985554]]
+Thrust2Weight: [[0.8999204039573669, 0.8999204039573669, 0.8999204039573669, 0.8999204039573669]]
+Force2Moment: [[62.499996185302734, 62.499996185302734, 62.499996185302734, 62.499996185302734]]

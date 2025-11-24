@@ -1,0 +1,7 @@
+- headless=True
+- env.num_envs=518
+- env.num_obstacles=200
+- env_dyn.num_obstacles=80
+- wandb.mode=offline
+- wandb.enabled=false
+- eval_interval=0
